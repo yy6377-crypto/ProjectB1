@@ -217,7 +217,7 @@ class MemoryPrompt {
       "Write a random memory or experience..."
     );
 
-    this.inputBox.position(1020, 450);
+    this.inputBox.position.center();
     this.inputBox.size(600, 150);
 
     this.inputBox.style("font-size", "16px");
